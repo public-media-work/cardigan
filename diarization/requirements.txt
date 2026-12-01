@@ -1,6 +1,6 @@
-fastapi==0.162.0
+fastapi==0.165.0
 uvicorn[standard]==0.54.0
-python-multipart==0.0.32
+python-multipart==0.0.34
 # Pinned: /transcribe swaps dataclasses.replace(_model.options,
 # initial_prompt=...) per request and imports whisperx.diarize.
 # DiarizationPipeline directly — verify both survive before bumping.
