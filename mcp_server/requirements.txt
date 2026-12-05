@@ -1,5 +1,5 @@
 # MCP Server Dependencies
 mcp>=1.27.0
-sse-starlette>=2.0.0
+sse-starlette>=3.7.1
 httpx>=0.26.0
 pydantic>=2.13.4
