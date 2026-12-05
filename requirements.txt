@@ -1,8 +1,8 @@
 # Cardigan v4.0 - Python Dependencies
 
 # API Framework
-fastapi>=0.162.0
-uvicorn[standard]>=0.54.0
+fastapi>=0.165.0
+uvicorn[standard]>=0.55.0
 pydantic>=2.13.4
 pydantic-settings>=2.14.1
 
@@ -44,7 +44,7 @@ pytest-asyncio>=0.23.0
 pytest-cov>=7.1.0
 
 # Linting/Formatting
-ruff>=0.17.3
+ruff>=0.17.6
 black>=26.10.1
 
 # Development
